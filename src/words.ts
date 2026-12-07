@@ -1,0 +1,9 @@
+// word|hint 1|hint 2
+export const DB: Record<string, string[]>={
+"Food":["Pizza|Often shared|Round","Biryani|Served at celebrations|Layered","Ice Cream|Dessert|Melts","Samosa|Tea-time company|Has corners","Burger|Eaten with hands|Stacked","Mango|Seasonal|Has a large seed","Noodles|Quick to make|Long","Chocolate|Popular gift|Bitter or sweet","Pani Puri|Street side|One bite","Dosa|Breakfast|Crispy"],
+"Places":["Airport|People wait here|Security","Library|Quiet|Shelves","Hospital|Open all night|White coats","Beach|Holiday|Grainy","Museum|Tickets|Old things","Railway Station|Crowded|Announcements","School|Bells|Uniforms","Cinema|Dark inside|Snacks","Temple|Shoes off|Bells","Gym|Mirrors|Sweat"],
+"Animals":["Elephant|Remembers|Heavy","Penguin|Cold|Waddles","Tiger|Solitary|Stripes","Octopus|Clever|Many limbs","Peacock|Shows off|Feathers","Camel|Dry places|Hump","Bat|Active at night|Hangs","Dolphin|Social|Leaps","Snake|Silent|Sheds","Owl|Wisdom|Big eyes"],
+"Objects":["Umbrella|Seasonal|Opens","Mirror|Daily use|Reflects","Pressure Cooker|Kitchen|Whistles","Headphones|Personal|Wired or not","Wallet|Pocket|Folds","Clock|On walls|Hands","Candle|Power cuts|Drips","Scissors|Careful|Pairs","Toothbrush|Morning|Bristles","Key|Easily lost|Small metal"],
+"Sports":["Cricket|Long matches|Wickets","Football|World event|Net","Chess|Silent|Kings","Badminton|Light equipment|Feathers","Kabaddi|Breathing matters|Raids","Swimming|Lanes|Goggles","Boxing|Rounds|Gloves","Carrom|Indoors|Powder","Archery|Focus|Target","Hockey|Curved gear|Team"],
+"Tech":["Smartphone|Always nearby|Touch","Wi-Fi|Invisible|Password","Drone|Overhead|Camera","Keyboard|Desk|Clicks","Password|Secret|Characters","Robot|Repetitive work|Machine","Bluetooth|Pairing|Short range","Satellite|Very far|Orbit","Printer|Often jams|Paper","Battery|Runs out|Charge"]};
+export const ICON: Record<string, string>={Food:"◒",Places:"⌂",Animals:"❖",Objects:"◇",Sports:"◎",Tech:"⌘"};
